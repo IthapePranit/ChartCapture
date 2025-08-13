@@ -24,7 +24,7 @@ class ScreenshotCapture:
         self.driver = None
         self.screenshots_dir = Path("screenshots")
         self.screenshots_dir.mkdir(exist_ok=True)
-        self.chart_url = "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT"
+        self.chart_url = "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT&interval=15"
         self.ist_timezone = pytz.timezone('Asia/Kolkata')
         self.setup_driver()
     
@@ -46,6 +46,8 @@ class ScreenshotCapture:
             options.add_argument("--ignore-certificate-errors")
             options.add_argument("--ignore-ssl-errors")
             options.add_argument("--ignore-certificate-errors-spki-list")
+            options.add_argument("--disable-features=VizDisplayCompositor")
+            options.add_argument("--force-device-scale-factor=1")
             
             # Use chromium binary installed by Nix
             options.binary_location = "/nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium"
@@ -66,16 +68,27 @@ class ScreenshotCapture:
             logger.error(f"Failed to initialize WebDriver: {e}")
             self.driver = None
     
-    def wait_for_chart_load(self, timeout=20):
+    def wait_for_chart_load(self, timeout=30):
         """Wait for TradingView chart to fully load"""
         try:
             wait = WebDriverWait(self.driver, timeout)
             
             # Wait for chart container to be present
-            wait.until(EC.presence_of_element_located((By.CLASS_NAME, "chart-container")))
+            wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, 
+                ".chart-container, [data-name='legend-source-item'], .tv-lightweight-charts")))
             
-            # Additional wait for chart to render
-            time.sleep(5)
+            # Wait for candlesticks to load
+            time.sleep(3)
+            
+            # Check if chart data is loaded by looking for price elements
+            try:
+                wait.until(EC.presence_of_element_located((By.CSS_SELECTOR,
+                    "[data-name='legend-source-item'], .tv-symbol-price-quote, .js-symbol-last")))
+            except TimeoutException:
+                logger.warning("Price data not found, but chart container is present")
+            
+            # Additional wait for chart to fully render
+            time.sleep(3)
             
             logger.info("Chart loaded successfully")
             return True
@@ -94,8 +107,45 @@ class ScreenshotCapture:
             body = self.driver.find_element(By.TAG_NAME, "body")
             body.send_keys(timeframe)
             
-            # Wait for timeframe to change
-            time.sleep(3)
+            # Wait for timeframe to change and handle any popup
+            time.sleep(2)
+            
+            # Check if there's a change interval popup and dismiss it
+            try:
+                # Look for any popup or modal that might appear
+                popup_selectors = [
+                    "[data-name='change-interval-dialog']",
+                    ".js-dialog",
+                    ".dialog",
+                    "[role='dialog']",
+                    ".tv-dialog"
+                ]
+                
+                for selector in popup_selectors:
+                    try:
+                        popup = self.driver.find_element(By.CSS_SELECTOR, selector)
+                        if popup.is_displayed():
+                            # Try to find and click confirm/apply button
+                            confirm_buttons = popup.find_elements(By.CSS_SELECTOR, 
+                                "button[data-name='apply'], button[data-name='submit'], .js-dialog__action-click")
+                            if confirm_buttons:
+                                confirm_buttons[0].click()
+                                logger.info("Confirmed timeframe change dialog")
+                                time.sleep(1)
+                                break
+                            else:
+                                # If no confirm button, try pressing Enter
+                                popup.send_keys("\n")
+                                time.sleep(1)
+                                break
+                    except:
+                        continue
+                        
+            except Exception as popup_error:
+                logger.debug(f"No popup to handle: {popup_error}")
+            
+            # Additional wait for chart to update
+            time.sleep(2)
             
             logger.info(f"Timeframe set to {timeframe} minutes")
             return True
@@ -123,8 +173,11 @@ class ScreenshotCapture:
                 logger.error("Chart failed to load properly")
                 return None
             
-            # Set 15-minute timeframe
+            # Set 15-minute timeframe (URL should already have interval=15, but double-check)
             self.set_timeframe("15")
+            
+            # Wait a bit more for any final rendering
+            time.sleep(2)
             
             # Generate filename with Indian timezone timestamp
             ist_time = datetime.now(self.ist_timezone)
