@@ -10,6 +10,7 @@ import sys
 import threading
 import time
 from datetime import datetime
+import pytz
 
 from screenshot_capture import ScreenshotCapture
 from pattern_analyzer import PatternAnalyzer
@@ -34,6 +35,7 @@ class TradingAnalysisBot:
         self.is_running = False
         self.analysis_results = []
         self.last_screenshot_path = None
+        self.ist_timezone = pytz.timezone('Asia/Kolkata')
         
     def analyze_current_chart(self):
         """Capture screenshot and analyze patterns"""
@@ -52,7 +54,9 @@ class TradingAnalysisBot:
             # Analyze patterns
             analysis_result = self.pattern_analyzer.analyze_patterns(screenshot_path)
             if analysis_result:
-                analysis_result['timestamp'] = datetime.now().isoformat()
+                # Use Indian timezone for timestamp
+                ist_time = datetime.now(self.ist_timezone)
+                analysis_result['timestamp'] = ist_time.isoformat()
                 analysis_result['screenshot_path'] = screenshot_path
                 
                 # Keep only last 50 results

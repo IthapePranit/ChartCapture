@@ -8,6 +8,7 @@ import os
 import time
 from datetime import datetime
 from pathlib import Path
+import pytz
 
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
@@ -24,6 +25,7 @@ class ScreenshotCapture:
         self.screenshots_dir = Path("screenshots")
         self.screenshots_dir.mkdir(exist_ok=True)
         self.chart_url = "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT"
+        self.ist_timezone = pytz.timezone('Asia/Kolkata')
         self.setup_driver()
     
     def setup_driver(self):
@@ -124,8 +126,9 @@ class ScreenshotCapture:
             # Set 15-minute timeframe
             self.set_timeframe("15")
             
-            # Generate filename with timestamp
-            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            # Generate filename with Indian timezone timestamp
+            ist_time = datetime.now(self.ist_timezone)
+            timestamp = ist_time.strftime("%Y%m%d_%H%M%S")
             screenshot_path = self.screenshots_dir / f"btc_15min_{timestamp}.png"
             
             # Take screenshot

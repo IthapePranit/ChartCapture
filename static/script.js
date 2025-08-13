@@ -4,6 +4,29 @@ let lastAnalysisTime = null;
 let refreshInterval = null;
 let nextAnalysisTimer = null;
 
+// Indian timezone offset configuration
+const IST_OFFSET = 5.5 * 60 * 60 * 1000; // IST is UTC+5:30
+
+// Convert UTC time to IST
+function toISTTime(utcTimeString) {
+    const utcTime = new Date(utcTimeString);
+    const istTime = new Date(utcTime.getTime() + IST_OFFSET);
+    return istTime;
+}
+
+// Format time in IST
+function formatISTTime(date) {
+    return date.toLocaleString('en-IN', {
+        timeZone: 'Asia/Kolkata',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+    });
+}
+
 // Initialize the application
 document.addEventListener('DOMContentLoaded', function() {
     // Initialize Feather icons
@@ -128,7 +151,7 @@ function createResultRow(result) {
     const row = document.createElement('tr');
     
     const timestamp = new Date(result.timestamp);
-    const timeStr = timestamp.toLocaleString();
+    const timeStr = formatISTTime(timestamp);
     
     const patternType = result.pattern_detected ? 
         result.pattern_type.replace('_', ' ').toUpperCase() : 'NONE';
@@ -312,7 +335,7 @@ function showDetails(result) {
         </div>
         
         <div class="mt-2">
-            <small class="text-muted">Analysis performed: ${timestamp.toLocaleString()}</small>
+            <small class="text-muted">Analysis performed: ${formatISTTime(timestamp)} IST</small>
         </div>
     `;
     
@@ -395,8 +418,9 @@ function showErrorInTable() {
 // Update status and last update time
 function updateLastUpdateTime() {
     const now = new Date();
+    const istTime = formatISTTime(now);
     document.getElementById('last-update').textContent = 
-        `Last update: ${now.toLocaleTimeString()}`;
+        `Last update: ${istTime} IST`;
     
     // Update status badge
     const statusBadge = document.getElementById('status-badge');
@@ -434,8 +458,15 @@ function updateNextAnalysisTime() {
     const timeUntilNext = nextQuarter - now;
     const minutesUntil = Math.floor(timeUntilNext / 60000);
     
+    // Convert to IST for display
+    const istNextTime = nextQuarter.toLocaleTimeString('en-IN', {
+        timeZone: 'Asia/Kolkata',
+        hour: '2-digit', 
+        minute: '2-digit'
+    });
+    
     document.getElementById('next-analysis').textContent = 
-        `${nextQuarter.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})} (${minutesUntil}m)`;
+        `${istNextTime} (${minutesUntil}m)`;
 }
 
 // Cleanup on page unload
