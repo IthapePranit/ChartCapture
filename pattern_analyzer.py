@@ -11,7 +11,7 @@ from typing import Optional, Dict, Any
 
 from google import genai
 from google.genai import types
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from indicator_analyzer import MultiIndicatorAnalyzer
 from telegram_notifier import TelegramNotifier
 
@@ -34,6 +34,8 @@ class EngulfingPattern(BaseModel):
 class PatternAnalyzer:
     def __init__(self):
         self.client = None
+        self.indicator_analyzer = MultiIndicatorAnalyzer()
+        self.telegram_notifier = TelegramNotifier()
         self.setup_client()
         
     def setup_client(self):
@@ -105,8 +107,8 @@ IMPORTANT: If no engulfing pattern exists in the latest 2 candles specifically, 
 Be extremely strict - only detect patterns in the most recent 2 candles on the chart.
 """
 
-    def analyze_patterns(self, screenshot_path: str) -> Optional[Dict[str, Any]]:
-        """Analyze screenshot for engulfing patterns using Gemini"""
+    def analyze_pattern(self, screenshot_path: str) -> Optional[Dict[str, Any]]:
+        """Analyze chart for engulfing patterns with multi-indicator confirmation"""
         try:
             if not self.client:
                 logger.error("Gemini client not available")
@@ -119,6 +121,29 @@ Be extremely strict - only detect patterns in the most recent 2 candles on the c
             
             logger.info(f"Analyzing chart: {screenshot_path}")
             
+            # Step 1: Analyze engulfing patterns
+            pattern_result = self._analyze_engulfing_pattern(screenshot_path)
+            if not pattern_result:
+                return None
+            
+            # Step 2: Analyze indicators
+            indicator_data = self.indicator_analyzer.analyze_indicators(screenshot_path)
+            
+            # Step 3: Combine pattern and indicator analysis
+            final_result = self._combine_analysis(pattern_result, indicator_data)
+            
+            # Step 4: Send Telegram alert
+            self._send_telegram_alert(final_result, indicator_data, screenshot_path)
+            
+            return final_result
+                
+        except Exception as e:
+            logger.error(f"Error during pattern analysis: {e}")
+            return None
+    
+    def _analyze_engulfing_pattern(self, screenshot_path: str) -> Optional[Dict[str, Any]]:
+        """Analyze engulfing patterns only"""
+        try:
             # Read image data
             with open(screenshot_path, "rb") as f:
                 image_bytes = f.read()
@@ -163,8 +188,99 @@ Be extremely strict - only detect patterns in the most recent 2 candles on the c
                 return None
                 
         except Exception as e:
-            logger.error(f"Error during pattern analysis: {e}")
+            logger.error(f"Error analyzing engulfing pattern: {e}")
             return None
+    
+    def _combine_analysis(self, pattern_result: Dict[str, Any], indicator_data) -> Dict[str, Any]:
+        """Combine pattern and indicator analysis with validation"""
+        try:
+            pattern_type = pattern_result.get("pattern_type", "none")
+            pattern_confidence = pattern_result.get("confidence_score", 0.0)
+            
+            # If no pattern detected, return original result with indicator context
+            if pattern_type == "none" or not pattern_result.get("pattern_detected", False):
+                if indicator_data:
+                    pattern_result["indicators"] = {
+                        "rsi_value": getattr(indicator_data, 'rsi_value', 50.0),
+                        "rsi_signal": getattr(indicator_data, 'rsi_signal', 'neutral'),
+                        "macd_signal_type": getattr(indicator_data, 'macd_signal_type', 'neutral'),
+                        "volume_status": getattr(indicator_data, 'volume_status', 'normal'),
+                        "trend_direction": getattr(indicator_data, 'trend_direction', 'sideways'),
+                        "market_strength": getattr(indicator_data, 'market_strength', 'neutral'),
+                        "confluence_score": getattr(indicator_data, 'confluence_score', 0.5),
+                        "trade_recommendation": getattr(indicator_data, 'trade_recommendation', 'hold')
+                    }
+                return pattern_result
+            
+            # Pattern detected - validate with indicators
+            if indicator_data and hasattr(self.indicator_analyzer, 'validate_engulfing_with_indicators'):
+                is_confirmed, final_confidence, confirmation_status = self.indicator_analyzer.validate_engulfing_with_indicators(
+                    pattern_type, pattern_confidence, indicator_data
+                )
+                
+                # Update result with indicator validation
+                pattern_result["indicator_confirmation"] = is_confirmed
+                pattern_result["confirmation_status"] = confirmation_status
+                pattern_result["final_confidence"] = final_confidence
+                pattern_result["original_confidence"] = pattern_confidence
+                
+                # Add detailed indicator data
+                pattern_result["indicators"] = {
+                    "rsi_value": getattr(indicator_data, 'rsi_value', 50.0),
+                    "rsi_signal": getattr(indicator_data, 'rsi_signal', 'neutral'),
+                    "macd_signal_type": getattr(indicator_data, 'macd_signal_type', 'neutral'),
+                    "volume_status": getattr(indicator_data, 'volume_status', 'normal'),
+                    "trend_direction": getattr(indicator_data, 'trend_direction', 'sideways'),
+                    "market_strength": getattr(indicator_data, 'market_strength', 'neutral'),
+                    "confluence_score": getattr(indicator_data, 'confluence_score', 0.5),
+                    "trade_recommendation": getattr(indicator_data, 'trade_recommendation', 'hold')
+                }
+                
+                logger.info(f"Multi-indicator validation: {confirmation_status} (final confidence: {final_confidence:.2f})")
+            else:
+                # No indicator data available
+                pattern_result["indicator_confirmation"] = False
+                pattern_result["confirmation_status"] = "no_indicator_data"
+                pattern_result["final_confidence"] = pattern_confidence
+            
+            return pattern_result
+            
+        except Exception as e:
+            logger.error(f"Error combining analysis: {e}")
+            return pattern_result
+    
+    def _send_telegram_alert(self, analysis_result: Dict[str, Any], indicator_data, screenshot_path: str):
+        """Send Telegram alert with analysis results"""
+        try:
+            pattern_type = analysis_result.get("pattern_type", "none")
+            confidence = analysis_result.get("final_confidence", analysis_result.get("confidence_score", 0.0))
+            
+            # Prepare indicator data for telegram
+            indicator_dict = None
+            if indicator_data:
+                indicator_dict = {
+                    "rsi_value": getattr(indicator_data, 'rsi_value', 50.0),
+                    "rsi_signal": getattr(indicator_data, 'rsi_signal', 'neutral'),
+                    "macd_signal_type": getattr(indicator_data, 'macd_signal_type', 'neutral'),
+                    "volume_status": getattr(indicator_data, 'volume_status', 'normal'),
+                    "trend_direction": getattr(indicator_data, 'trend_direction', 'sideways'),
+                    "market_strength": getattr(indicator_data, 'market_strength', 'neutral'),
+                    "confluence_score": getattr(indicator_data, 'confluence_score', 0.5),
+                    "trade_recommendation": getattr(indicator_data, 'trade_recommendation', 'hold')
+                }
+            elif "indicators" in analysis_result:
+                indicator_dict = analysis_result["indicators"]
+            
+            # Send alert
+            self.telegram_notifier.send_pattern_alert_sync(
+                pattern_type=pattern_type,
+                confidence=confidence,
+                indicator_data=indicator_dict,
+                screenshot_path=screenshot_path
+            )
+            
+        except Exception as e:
+            logger.error(f"Error sending Telegram alert: {e}")
     
     def format_analysis_summary(self, analysis: Dict[str, Any]) -> str:
         """Format analysis results into readable summary"""

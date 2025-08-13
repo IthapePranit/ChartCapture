@@ -9,6 +9,7 @@ This is an automated Bitcoin trading pattern analysis tool that captures Trading
 Preferred communication style: Simple, everyday language.
 Pattern detection requirement: Only detect engulfing patterns in the latest 2 candles on the chart (rightmost edge). If no pattern exists in the most recent 2 candles, return "not found".
 Timing requirement: Analysis should run only at exact 15-minute intervals (00, 15, 30, 45 minutes) in IST, not at random times.
+Enhancement requirements: Multi-indicator confirmation system (RSI, MACD, Volume) and Telegram alerts for trading signals.
 
 ## System Architecture
 
@@ -34,8 +35,10 @@ The application follows a modular architecture with four main components:
 ### Data Flow
 1. Automated screenshot capture at exact 15-minute intervals (00, 15, 30, 45 minutes IST) from TradingView
 2. AI analysis of chart images for engulfing patterns (latest 2 candles only)
-3. Structured data extraction with confidence scores and trade recommendations
-4. Real-time display through web interface with API endpoints
+3. Multi-indicator analysis (RSI, MACD, Volume) for pattern confirmation
+4. Combined analysis with confidence scoring and trade validation
+5. Telegram alerts with detailed trading signals and chart screenshots
+6. Real-time display through web interface with API endpoints
 
 ### Key Design Decisions
 - **Headless Browser**: Chrome WebDriver configured for server environments without GUI
@@ -58,6 +61,8 @@ The application follows a modular architecture with four main components:
 - **google-genai**: Official Google Gemini client library
 - **Pydantic**: Data validation and parsing for AI responses
 - **selenium**: Browser automation and screenshot capture
+- **python-telegram-bot**: Telegram bot integration for trading alerts
+- **requests**: HTTP client for external API communications
 
 ### Frontend Dependencies
 - **Bootstrap 5.3.2**: UI framework and responsive grid system

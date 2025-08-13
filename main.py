@@ -148,6 +148,12 @@ class TradingAnalysisBot:
             # Wait a moment for web app to start
             time.sleep(2)
             
+            # Send startup notification
+            try:
+                self.pattern_analyzer.telegram_notifier.send_startup_notification()
+            except Exception as e:
+                logger.warning(f"Could not send startup notification: {e}")
+            
             # Check if we're at a 15-minute mark, if so run initial analysis
             now = datetime.now(self.ist_timezone)
             if now.minute % 15 == 0 and now.second < 30:
