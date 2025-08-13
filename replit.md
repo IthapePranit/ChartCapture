@@ -8,6 +8,7 @@ This is an automated Bitcoin trading pattern analysis tool that captures Trading
 
 Preferred communication style: Simple, everyday language.
 Pattern detection requirement: Only detect engulfing patterns in the latest 2 candles on the chart (rightmost edge). If no pattern exists in the most recent 2 candles, return "not found".
+Timing requirement: Analysis should run only at exact 15-minute intervals (00, 15, 30, 45 minutes) in IST, not at random times.
 
 ## System Architecture
 
@@ -31,7 +32,7 @@ The application follows a modular architecture with four main components:
 - **AI Integration**: Google Gemini API with structured response validation using Pydantic
 
 ### Data Flow
-1. Automated screenshot capture every 15 minutes from TradingView
+1. Automated screenshot capture at exact 15-minute intervals (00, 15, 30, 45 minutes IST) from TradingView
 2. AI analysis of chart images for engulfing patterns (latest 2 candles only)
 3. Structured data extraction with confidence scores and trade recommendations
 4. Real-time display through web interface with API endpoints

@@ -9,7 +9,7 @@ import os
 import sys
 import threading
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 import pytz
 
 from screenshot_capture import ScreenshotCapture
@@ -74,23 +74,52 @@ class TradingAnalysisBot:
         except Exception as e:
             logger.error(f"Error during analysis cycle: {e}")
     
+    def wait_for_next_15min_mark(self):
+        """Wait until the next exact 15-minute mark (00, 15, 30, 45)"""
+        now = datetime.now(self.ist_timezone)
+        current_minute = now.minute
+        
+        # Calculate next 15-minute mark
+        next_marks = [0, 15, 30, 45, 60]
+        next_minute = None
+        
+        for mark in next_marks:
+            if mark > current_minute:
+                next_minute = mark
+                break
+        
+        if next_minute is None or next_minute == 60:
+            # Move to next hour
+            next_time = now.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
+        else:
+            next_time = now.replace(minute=next_minute, second=0, microsecond=0)
+        
+        wait_seconds = (next_time - now).total_seconds()
+        logger.info(f"Current time: {now.strftime('%H:%M:%S')} IST")
+        logger.info(f"Next analysis at: {next_time.strftime('%H:%M:%S')} IST")
+        logger.info(f"Waiting {wait_seconds:.0f} seconds until next 15-minute mark")
+        
+        # Sleep in smaller chunks to allow for graceful shutdown
+        total_waited = 0
+        while total_waited < wait_seconds and self.is_running:
+            sleep_chunk = min(10, wait_seconds - total_waited)  # Sleep max 10 seconds at a time
+            time.sleep(sleep_chunk)
+            total_waited += sleep_chunk
+
     def run_analysis_loop(self):
-        """Main analysis loop - runs every 15 minutes"""
-        logger.info("Starting 15-minute analysis loop")
+        """Main analysis loop - runs at exact 15-minute intervals"""
+        logger.info("Starting 15-minute analysis loop - will run at :00, :15, :30, :45 marks only")
         
         while self.is_running:
             try:
+                # Wait for the next exact 15-minute mark
+                self.wait_for_next_15min_mark()
+                
+                if not self.is_running:
+                    break
+                    
+                # Run analysis at the exact 15-minute mark
                 self.analyze_current_chart()
-                
-                # Wait 15 minutes (900 seconds)
-                wait_time = 900
-                logger.info(f"Waiting {wait_time} seconds until next analysis")
-                
-                # Sleep in smaller chunks to allow for graceful shutdown
-                for _ in range(wait_time):
-                    if not self.is_running:
-                        break
-                    time.sleep(1)
                     
             except KeyboardInterrupt:
                 logger.info("Received interrupt signal")
@@ -119,9 +148,13 @@ class TradingAnalysisBot:
             # Wait a moment for web app to start
             time.sleep(2)
             
-            # Run initial analysis
-            logger.info("Running initial analysis...")
-            self.analyze_current_chart()
+            # Check if we're at a 15-minute mark, if so run initial analysis
+            now = datetime.now(self.ist_timezone)
+            if now.minute % 15 == 0 and now.second < 30:
+                logger.info("Running initial analysis at 15-minute mark...")
+                self.analyze_current_chart()
+            else:
+                logger.info("Waiting for next 15-minute mark before starting analysis...")
             
             # Start the main analysis loop
             self.run_analysis_loop()
