@@ -24,7 +24,7 @@ class ScreenshotCapture:
         self.driver = None
         self.screenshots_dir = Path("screenshots")
         self.screenshots_dir.mkdir(exist_ok=True)
-        self.chart_url = "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT&interval=15"
+        self.chart_url = "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT&interval=15&theme=dark&hide_side_toolbar=1&hide_top_toolbar=1&style=1"
         self.ist_timezone = pytz.timezone('Asia/Kolkata')
         self.setup_driver()
     
@@ -165,7 +165,7 @@ class ScreenshotCapture:
             
             logger.info("Loading TradingView Bitcoin chart...")
             
-            # Navigate to chart
+            # Navigate to chart with parameters to avoid popups
             self.driver.get(self.chart_url)
             
             # Wait for chart to load
@@ -173,10 +173,11 @@ class ScreenshotCapture:
                 logger.error("Chart failed to load properly")
                 return None
             
-            # Set 15-minute timeframe (URL should already have interval=15, but double-check)
-            self.set_timeframe("15")
+            # Additional wait and popup dismissal
+            time.sleep(3)
+            self.dismiss_all_popups()
             
-            # Wait a bit more for any final rendering
+            # Wait for any UI changes
             time.sleep(2)
             
             # Generate filename with Indian timezone timestamp
@@ -217,6 +218,58 @@ class ScreenshotCapture:
             
         except Exception as e:
             logger.error(f"Error restarting driver: {e}")
+    
+    def dismiss_all_popups(self):
+        """Aggressively dismiss any popups or dialogs"""
+        try:
+            # Send Escape key multiple times to close any dialogs
+            self.driver.find_element(By.TAG_NAME, "body").send_keys("\x1b" * 3)
+            time.sleep(1)
+            
+            # Click outside any potential dialogs
+            chart_container = self.driver.find_element(By.TAG_NAME, "body")
+            chart_container.click()
+            time.sleep(1)
+            
+            # Look for specific popup elements and dismiss them
+            popup_selectors = [
+                # Change interval dialog
+                "[data-name='change-interval-dialog']",
+                # Any visible dialogs
+                ".js-dialog:not([style*='display: none'])",
+                ".dialog:not([style*='display: none'])",
+                "[role='dialog']:not([style*='display: none'])",
+                # TradingView specific
+                ".tv-dialog:not([style*='display: none'])",
+                ".tv-dialog--popup:not([style*='display: none'])"
+            ]
+            
+            for selector in popup_selectors:
+                try:
+                    elements = self.driver.find_elements(By.CSS_SELECTOR, selector)
+                    for element in elements:
+                        if element.is_displayed():
+                            # Try multiple ways to close
+                            try:
+                                # Press Escape on the element
+                                element.send_keys("\x1b")
+                                time.sleep(0.5)
+                            except:
+                                pass
+                            
+                            try:
+                                # Click outside the dialog
+                                self.driver.execute_script("arguments[0].style.display = 'none';", element)
+                                time.sleep(0.5)
+                            except:
+                                pass
+                except:
+                    continue
+            
+            logger.info("Popup dismissal completed")
+            
+        except Exception as e:
+            logger.debug(f"Error dismissing popups: {e}")
     
     def cleanup(self):
         """Clean up resources"""

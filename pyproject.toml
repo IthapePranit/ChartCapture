@@ -8,7 +8,9 @@ dependencies = [
     "google-genai>=1.29.0",
     "pathlib>=1.0.1",
     "pydantic>=2.11.7",
+    "python-telegram-bot>=22.3",
     "pytz>=2025.2",
+    "requests>=2.32.4",
     "selenium>=4.35.0",
     "sift-stack-py>=0.8.3",
 ]
