@@ -1,0 +1,206 @@
+/* Bitcoin Trading Pattern Analysis Styles */
+
+:root {
+    --primary-color: #f7931a;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.navbar-brand i {
+    width: 24px;
+    height: 24px;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+/* Pattern type badges */
+.pattern-bullish {
+    background-color: var(--success-color) !important;
+}
+
+.pattern-bearish {
+    background-color: var(--danger-color) !important;
+}
+
+.pattern-none {
+    background-color: #6c757d !important;
+}
+
+/* Trade viability badges */
+.trade-high {
+    background-color: var(--success-color) !important;
+}
+
+.trade-medium {
+    background-color: var(--warning-color) !important;
+    color: #000 !important;
+}
+
+.trade-low {
+    background-color: var(--danger-color) !important;
+}
+
+.trade-none {
+    background-color: #6c757d !important;
+}
+
+/* Confidence progress bars */
+.confidence-bar {
+    height: 8px;
+    border-radius: 4px;
+}
+
+.confidence-high {
+    background-color: var(--success-color) !important;
+}
+
+.confidence-medium {
+    background-color: var(--warning-color) !important;
+}
+
+.confidence-low {
+    background-color: var(--danger-color) !important;
+}
+
+/* Screenshot thumbnail */
+.screenshot-thumb {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.screenshot-thumb:hover {
+    transform: scale(1.1);
+}
+
+/* Status indicators */
+.status-running {
+    background-color: var(--success-color) !important;
+}
+
+.status-error {
+    background-color: var(--danger-color) !important;
+}
+
+.status-warning {
+    background-color: var(--warning-color) !important;
+}
+
+/* Table enhancements */
+.table thead th {
+    border-top: none;
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.875rem;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.025);
+}
+
+/* Modal enhancements */
+.modal-content {
+    border-radius: 0.5rem;
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+/* Details formatting */
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.detail-value {
+    color: #6c757d;
+    text-align: right;
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid var(--primary-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .screenshot-thumb {
+        width: 40px;
+        height: 30px;
+    }
+}
+
+/* Alert enhancements */
+.alert {
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.1);
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #721c24;
+}
+
+.alert-info {
+    background-color: rgba(23, 162, 184, 0.1);
+    color: #0c5460;
+}
