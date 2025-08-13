@@ -54,27 +54,36 @@ class PatternAnalyzer:
 You are an expert technical analyst specializing in cryptocurrency trading patterns. 
 Analyze this Bitcoin 15-minute chart screenshot for engulfing candlestick patterns.
 
+CRITICAL REQUIREMENT: ONLY analyze the LATEST 2 CANDLES on the rightmost edge of the chart. 
+If no engulfing pattern exists in the most recent 2 candles, set pattern_detected=false and pattern_type="none".
+
 ANALYSIS REQUIREMENTS:
 
-1. ENGULFING PATTERN DETECTION:
-   - Look for bullish engulfing: small red candle followed by larger green candle that completely engulfs it
-   - Look for bearish engulfing: small green candle followed by larger red candle that completely engulfs it
-   - Verify the engulfing candle's body completely covers the previous candle's body
-   - Check that the pattern occurs after a clear trend (not in consolidation)
+1. ENGULFING PATTERN DETECTION (LATEST 2 CANDLES ONLY):
+   - Focus ONLY on the last 2 candlesticks on the far right of the chart
+   - Bullish engulfing: previous candle is red/bearish, current candle is green/bullish and completely engulfs the previous candle's body
+   - Bearish engulfing: previous candle is green/bullish, current candle is red/bearish and completely engulfs the previous candle's body
+   - The engulfing candle's body must completely cover the previous candle's body (high to low)
+   - Ignore any patterns that occurred earlier in the chart history
 
-2. TRADE POSITIONING ANALYSIS:
+2. VALIDATION CRITERIA:
+   - The pattern MUST be in the rightmost 2 candles only
+   - The engulfing candle must be significantly larger than the previous candle
+   - The pattern should occur after a small trend (at least 3-4 candles in same direction before the pattern)
+
+3. TRADE POSITIONING ANALYSIS (if pattern found in latest 2 candles):
    - Assess if pattern occurs at key support/resistance levels
    - Evaluate trend context (uptrend, downtrend, sideways)
    - Check for confluence with moving averages, trendlines, or psychological levels
    - Consider volume if visible on the chart
 
-3. MARKET STRUCTURE EVALUATION:
+4. MARKET STRUCTURE EVALUATION:
    - Identify overall market structure and trend
    - Note any break of structure or change of character
    - Assess momentum and price action context
    - Look for higher highs/lower lows pattern
 
-4. TRADE SETUP QUALITY:
+5. TRADE SETUP QUALITY:
    - Rate the overall trade viability (high/medium/low/none)
    - Suggest appropriate entry zones
    - Recommend stop loss placement
@@ -82,11 +91,16 @@ ANALYSIS REQUIREMENTS:
    - Consider risk-reward ratio
 
 CONFIDENCE SCORING:
-- Pattern confidence: How certain you are about the pattern identification (0.0-1.0)
+- Pattern confidence: How certain you are about the pattern identification in the latest 2 candles (0.0-1.0)
 - Trade confidence: How viable the trading opportunity is (0.0-1.0)
 
-Provide detailed analysis focusing on actionable trading insights.
-Be conservative in your assessment - only flag high-confidence patterns.
+IMPORTANT: If no engulfing pattern exists in the latest 2 candles specifically, return:
+- pattern_detected: false
+- pattern_type: "none"
+- confidence_score: 0.0
+- trade_viability: "none"
+
+Be extremely strict - only detect patterns in the most recent 2 candles on the chart.
 """
 
     def analyze_patterns(self, screenshot_path: str) -> Optional[Dict[str, Any]]:

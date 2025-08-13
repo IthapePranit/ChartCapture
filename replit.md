@@ -7,6 +7,7 @@ This is an automated Bitcoin trading pattern analysis tool that captures Trading
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Pattern detection requirement: Only detect engulfing patterns in the latest 2 candles on the chart (rightmost edge). If no pattern exists in the most recent 2 candles, return "not found".
 
 ## System Architecture
 
@@ -31,7 +32,7 @@ The application follows a modular architecture with four main components:
 
 ### Data Flow
 1. Automated screenshot capture every 15 minutes from TradingView
-2. AI analysis of chart images for engulfing patterns
+2. AI analysis of chart images for engulfing patterns (latest 2 candles only)
 3. Structured data extraction with confidence scores and trade recommendations
 4. Real-time display through web interface with API endpoints
 
