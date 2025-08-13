@@ -51,7 +51,7 @@ class MultiIndicatorAnalyzer:
     def setup_gemini_client(self):
         """Initialize Gemini client"""
         try:
-            api_key = os.environ.get("GEMINI_API_KEY")
+            api_key = "AIzaSyAQeKBJsxvbACz8krl0UNlqHjDAIcfeA90"
             if not api_key:
                 logger.error("GEMINI_API_KEY not found in environment")
                 return

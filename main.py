@@ -134,7 +134,7 @@ class TradingAnalysisBot:
             logger.info("Starting Bitcoin Trading Pattern Analysis Tool")
             
             # Verify required environment variables
-            if not os.getenv("GEMINI_API_KEY"):
+            if not "AIzaSyAQeKBJsxvbACz8krl0UNlqHjDAIcfeA90":
                 logger.error("GEMINI_API_KEY environment variable not set")
                 return False
             

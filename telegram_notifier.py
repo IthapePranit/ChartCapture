@@ -25,8 +25,8 @@ class TelegramNotifier:
     def setup_telegram(self):
         """Initialize Telegram bot"""
         try:
-            bot_token = os.environ.get("TELEGRAM_BOT_TOKEN")
-            chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+            bot_token = "8351820589:AAGpJ52gmY-QwjMhadySLi_F_HDr-b3nh7k"
+            chat_id = "1158456595"
             
             if not bot_token:
                 logger.warning("TELEGRAM_BOT_TOKEN not found - Telegram alerts disabled")

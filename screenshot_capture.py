@@ -49,17 +49,14 @@ class ScreenshotCapture:
             options.add_argument("--disable-features=VizDisplayCompositor")
             options.add_argument("--force-device-scale-factor=1")
             
-            # Use chromium binary installed by Nix
-            options.binary_location = "/nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium"
+                        # User agent to avoid detection
+            options.add_argument(
+                "--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            )
             
-            # User agent to avoid detection
-            options.add_argument("--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
-            
-            # Use system chromedriver
-            from selenium.webdriver.chrome.service import Service
-            service = Service("/nix/store/8zj50jw4w0hby47167kqqsaqw4mm5bkd-chromedriver-unwrapped-138.0.7204.100/bin/chromedriver")
-            self.driver = webdriver.Chrome(service=service, options=options)
-                
+            # Use system ChromeDriver (must be in PATH)
+            self.driver = webdriver.Chrome(options=options)
             self.driver.set_page_load_timeout(30)
             
             logger.info("Chrome WebDriver initialized successfully")

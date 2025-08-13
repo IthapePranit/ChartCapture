@@ -41,7 +41,7 @@ class PatternAnalyzer:
     def setup_client(self):
         """Initialize Google Gemini client"""
         try:
-            api_key = os.getenv("GEMINI_API_KEY")
+            api_key = "AIzaSyAQeKBJsxvbACz8krl0UNlqHjDAIcfeA90"
             if not api_key:
                 raise ValueError("GEMINI_API_KEY environment variable not set")
                 
@@ -107,7 +107,7 @@ IMPORTANT: If no engulfing pattern exists in the latest 2 candles specifically, 
 Be extremely strict - only detect patterns in the most recent 2 candles on the chart.
 """
 
-    def analyze_pattern(self, screenshot_path: str) -> Optional[Dict[str, Any]]:
+    def analyze_patterns(self, screenshot_path: str) -> Optional[Dict[str, Any]]:
         """Analyze chart for engulfing patterns with multi-indicator confirmation"""
         try:
             if not self.client:
