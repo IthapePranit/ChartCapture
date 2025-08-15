@@ -11,7 +11,7 @@ import threading
 import time
 from datetime import datetime, timedelta
 import pytz
-
+import asyncio
 from screenshot_capture import ScreenshotCapture
 from pattern_analyzer import PatternAnalyzer
 from web_app import WebApp
@@ -26,7 +26,13 @@ logging.basicConfig(
     ]
 )
 logger = logging.getLogger(__name__)
-
+# Ensure a compatible asyncio event loop policy on Windows
+if sys.platform.startswith("win"):
+    try:
+        asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
+    except Exception:
+        # Best-effort: if policy cannot be set, continue with default
+        pass
 class TradingAnalysisBot:
     def __init__(self):
         self.screenshot_capture = ScreenshotCapture()

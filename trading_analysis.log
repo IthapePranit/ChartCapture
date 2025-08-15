@@ -1266,3 +1266,896 @@
 2025-08-13 22:31:15,509 - screenshot_capture - INFO - Screenshot capture cleanup completed
 2025-08-13 22:31:15,510 - __main__ - INFO - Trading analysis bot stopped
 2025-08-13 22:31:15,600 - screenshot_capture - INFO - Screenshot capture cleanup completed
+2025-08-14 20:47:32,231 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2025-08-14 20:47:32,233 - selenium.webdriver.common.selenium_manager - WARNING - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2025-08-14 20:47:34,447 - screenshot_capture - INFO - Chrome WebDriver initialized successfully
+2025-08-14 20:47:36,642 - indicator_analyzer - INFO - Gemini client initialized for indicator analysis
+2025-08-14 20:47:38,301 - telegram_notifier - INFO - Telegram notifier initialized successfully
+2025-08-14 20:47:39,972 - pattern_analyzer - INFO - Gemini client initialized successfully
+2025-08-14 20:47:39,979 - __main__ - INFO - Starting Bitcoin Trading Pattern Analysis Tool
+2025-08-14 20:47:39,980 - web_app - INFO - Starting web application on port 5000
+2025-08-14 20:47:39,980 - __main__ - INFO - Web interface started on http://localhost:5000
+2025-08-14 20:47:40,058 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.4:5000
+2025-08-14 20:47:40,058 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 20:47:42,020 - telegram_notifier - ERROR - Error sending status update: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-08-14 20:47:42,020 - __main__ - INFO - Waiting for next 15-minute mark before starting analysis...
+2025-08-14 20:47:42,021 - __main__ - INFO - Starting 15-minute analysis loop - will run at :00, :15, :30, :45 marks only
+2025-08-14 20:47:42,021 - __main__ - INFO - Current time: 20:47:42 IST
+2025-08-14 20:47:42,021 - __main__ - INFO - Next analysis at: 21:00:00 IST
+2025-08-14 20:47:42,022 - __main__ - INFO - Waiting 738 seconds until next 15-minute mark
+2025-08-14 21:00:00,052 - __main__ - INFO - Starting chart analysis cycle
+2025-08-14 21:00:00,079 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-14 21:00:30,213 - screenshot_capture - ERROR - WebDriver error during screenshot: Message: timeout: Timed out receiving message from renderer: 26.038
+  (Session info: chrome=139.0.7258.128)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff69e1f6b25+79621]
+	GetHandleVerifier [0x0x7ff69e1f6b80+79712]
+	(No symbol) [0x0x7ff69df8c0ea]
+	(No symbol) [0x0x7ff69df79a0c]
+	(No symbol) [0x0x7ff69df796fa]
+	(No symbol) [0x0x7ff69df772c8]
+	(No symbol) [0x0x7ff69df77d2f]
+	(No symbol) [0x0x7ff69df8694e]
+	(No symbol) [0x0x7ff69df9c911]
+	(No symbol) [0x0x7ff69dfa3a6a]
+	(No symbol) [0x0x7ff69df784cd]
+	(No symbol) [0x0x7ff69df9c645]
+	(No symbol) [0x0x7ff69e03373d]
+	(No symbol) [0x0x7ff69e00af13]
+	(No symbol) [0x0x7ff69dfd4151]
+	(No symbol) [0x0x7ff69dfd4ee3]
+	GetHandleVerifier [0x0x7ff69e4b683d+2962461]
+	GetHandleVerifier [0x0x7ff69e4b0b5d+2938685]
+	GetHandleVerifier [0x0x7ff69e4cf71d+3064573]
+	GetHandleVerifier [0x0x7ff69e210c6e+186446]
+	GetHandleVerifier [0x0x7ff69e218a3f+218655]
+	GetHandleVerifier [0x0x7ff69e1ff914+115956]
+	GetHandleVerifier [0x0x7ff69e1ffac9+116393]
+	GetHandleVerifier [0x0x7ff69e1e5ef8+10968]
+	BaseThreadInitThunk [0x0x7ffa6785e8d7+23]
+	RtlUserThreadStart [0x0x7ffa67d9c34c+44]
+
+2025-08-14 21:01:03,056 - screenshot_capture - INFO - Chrome WebDriver initialized successfully
+2025-08-14 21:01:03,056 - screenshot_capture - INFO - WebDriver restarted
+2025-08-14 21:01:03,057 - __main__ - ERROR - Failed to capture screenshot
+2025-08-14 21:01:03,059 - __main__ - INFO - Current time: 21:01:03 IST
+2025-08-14 21:01:03,059 - __main__ - INFO - Next analysis at: 21:15:00 IST
+2025-08-14 21:01:03,060 - __main__ - INFO - Waiting 837 seconds until next 15-minute mark
+2025-08-14 21:15:00,037 - __main__ - INFO - Starting chart analysis cycle
+2025-08-14 21:15:00,038 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-14 21:15:30,067 - screenshot_capture - ERROR - WebDriver error during screenshot: Message: timeout: Timed out receiving message from renderer: 30.000
+  (Session info: chrome=139.0.7258.128)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff69e1f6b25+79621]
+	GetHandleVerifier [0x0x7ff69e1f6b80+79712]
+	(No symbol) [0x0x7ff69df8c0ea]
+	(No symbol) [0x0x7ff69df79a0c]
+	(No symbol) [0x0x7ff69df796fa]
+	(No symbol) [0x0x7ff69df772c8]
+	(No symbol) [0x0x7ff69df77b4c]
+	(No symbol) [0x0x7ff69df9009a]
+	(No symbol) [0x0x7ff69e03416e]
+	(No symbol) [0x0x7ff69e00b13a]
+	(No symbol) [0x0x7ff69e0333d0]
+	(No symbol) [0x0x7ff69e00af13]
+	(No symbol) [0x0x7ff69dfd4151]
+	(No symbol) [0x0x7ff69dfd4ee3]
+	GetHandleVerifier [0x0x7ff69e4b683d+2962461]
+	GetHandleVerifier [0x0x7ff69e4b0b5d+2938685]
+	GetHandleVerifier [0x0x7ff69e4cf71d+3064573]
+	GetHandleVerifier [0x0x7ff69e210c6e+186446]
+	GetHandleVerifier [0x0x7ff69e218a3f+218655]
+	GetHandleVerifier [0x0x7ff69e1ff914+115956]
+	GetHandleVerifier [0x0x7ff69e1ffac9+116393]
+	GetHandleVerifier [0x0x7ff69e1e5ef8+10968]
+	BaseThreadInitThunk [0x0x7ffa6785e8d7+23]
+	RtlUserThreadStart [0x0x7ffa67d9c34c+44]
+
+2025-08-14 21:15:40,486 - screenshot_capture - INFO - Chrome WebDriver initialized successfully
+2025-08-14 21:15:40,486 - screenshot_capture - INFO - WebDriver restarted
+2025-08-14 21:15:40,487 - __main__ - ERROR - Failed to capture screenshot
+2025-08-14 21:15:40,487 - __main__ - INFO - Current time: 21:15:40 IST
+2025-08-14 21:15:40,488 - __main__ - INFO - Next analysis at: 21:30:00 IST
+2025-08-14 21:15:40,488 - __main__ - INFO - Waiting 860 seconds until next 15-minute mark
+2025-08-14 22:02:07,444 - __main__ - INFO - Received interrupt signal
+2025-08-14 22:02:07,451 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/eb0132cdf8bec593519d9ca0a8cdf59f
+2025-08-14 22:02:11,523 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000028286CE7BB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/eb0132cdf8bec593519d9ca0a8cdf59f
+2025-08-14 22:02:15,577 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000028286D50510>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/eb0132cdf8bec593519d9ca0a8cdf59f
+2025-08-14 22:02:19,613 - screenshot_capture - INFO - Screenshot capture cleanup completed
+2025-08-14 22:02:19,613 - __main__ - INFO - Trading analysis bot stopped
+2025-08-14 22:02:19,613 - screenshot_capture - INFO - Screenshot capture cleanup completed
+2025-08-14 22:02:19,613 - __main__ - INFO - Trading analysis bot stopped
+2025-08-14 22:02:37,500 - screenshot_capture - INFO - Chrome WebDriver initialized successfully
+2025-08-14 22:02:39,667 - indicator_analyzer - INFO - Gemini client initialized for indicator analysis
+2025-08-14 22:02:41,014 - telegram_notifier - INFO - Telegram notifier initialized successfully
+2025-08-14 22:02:42,334 - pattern_analyzer - INFO - Gemini client initialized successfully
+2025-08-14 22:02:42,341 - __main__ - INFO - Starting Bitcoin Trading Pattern Analysis Tool
+2025-08-14 22:02:42,342 - web_app - INFO - Starting web application on port 5000
+2025-08-14 22:02:42,342 - __main__ - INFO - Web interface started on http://localhost:5000
+2025-08-14 22:02:42,425 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.4:5000
+2025-08-14 22:02:42,426 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 22:02:46,469 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8351820589:AAGpJ52gmY-QwjMhadySLi_F_HDr-b3nh7k/sendMessage "HTTP/1.1 200 OK"
+2025-08-14 22:02:46,471 - __main__ - INFO - Waiting for next 15-minute mark before starting analysis...
+2025-08-14 22:02:46,472 - __main__ - INFO - Starting 15-minute analysis loop - will run at :00, :15, :30, :45 marks only
+2025-08-14 22:02:46,472 - __main__ - INFO - Current time: 22:02:46 IST
+2025-08-14 22:02:46,473 - __main__ - INFO - Next analysis at: 22:15:00 IST
+2025-08-14 22:02:46,473 - __main__ - INFO - Waiting 734 seconds until next 15-minute mark
+2025-08-14 22:02:54,304 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:54] "GET / HTTP/1.1" 200 -
+2025-08-14 22:02:54,558 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-14 22:02:54,612 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:54] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-14 22:02:55,473 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:02:55,488 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:02:55,490 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:02:55,572 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:02:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-14 22:03:25,946 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:03:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:03:25,949 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:03:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:03:25,952 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:03:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:03:55,949 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:03:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:03:55,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:03:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:03:55,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:03:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:04:25,937 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:04:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:04:25,937 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:04:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:04:25,939 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:04:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:04:55,946 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:04:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:04:55,948 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:04:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:04:55,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:04:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:05:25,942 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:05:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:05:25,943 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:05:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:05:25,946 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:05:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:05:55,958 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:05:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:05:55,963 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:05:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:05:55,968 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:05:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:06:25,940 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:06:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:06:25,942 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:06:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:06:25,945 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:06:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:07:26,953 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:07:26] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:07:26,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:07:26] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:07:26,956 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:07:26] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:08:27,940 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:08:27] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:08:27,940 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:08:27] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:08:27,945 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:08:27] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:09:28,948 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:09:28] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:09:28,950 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:09:28] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:09:28,955 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:09:28] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:10:29,945 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:10:29] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:10:29,947 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:10:29] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:10:29,989 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:10:29] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:11:30,943 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:11:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:11:30,946 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:11:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:11:30,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:11:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:12:31,967 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:12:31] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:12:31,971 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:12:31] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:12:31,973 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:12:31] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:13:32,943 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:13:32] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:13:32,946 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:13:32] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:13:32,949 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:13:32] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:14:18,856 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:18] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:14:18,859 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:18] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:14:18,862 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:18] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:14:25,469 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:14:25,471 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:14:25,473 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:14:31,347 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:31] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:14:31,349 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:31] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:14:31,352 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:31] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:14:55,956 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:14:55,959 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:14:55,961 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:14:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:15:00,038 - __main__ - INFO - Starting chart analysis cycle
+2025-08-14 22:15:00,044 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-14 22:15:11,399 - screenshot_capture - INFO - Chart loaded successfully
+2025-08-14 22:15:17,075 - screenshot_capture - INFO - Popup dismissal completed
+2025-08-14 22:15:19,340 - screenshot_capture - INFO - Screenshot saved: screenshots\btc_15min_20250814_221519.png
+2025-08-14 22:15:19,341 - __main__ - INFO - Screenshot captured: screenshots\btc_15min_20250814_221519.png
+2025-08-14 22:15:19,344 - pattern_analyzer - INFO - Analyzing chart: screenshots\btc_15min_20250814_221519.png
+2025-08-14 22:15:19,411 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-14 22:15:25,948 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:15:25,950 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:15:25,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:15:28,661 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-14 22:15:28,717 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-14 22:15:28,721 - pattern_analyzer - INFO - Pattern analysis completed: bearish_engulfing (confidence: 0.90)
+2025-08-14 22:15:28,724 - indicator_analyzer - INFO - Analyzing indicators from: screenshots\btc_15min_20250814_221519.png
+2025-08-14 22:15:28,727 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-14 22:15:42,848 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-14 22:15:42,855 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-14 22:15:42,857 - indicator_analyzer - INFO - Indicator analysis completed - RSI: 73.5, MACD Signal: bullish_cross
+2025-08-14 22:15:42,859 - indicator_analyzer - INFO - Pattern validation: weak_confirmation (score: 0.50)
+2025-08-14 22:15:42,860 - indicator_analyzer - INFO - Confirmation reasons: RSI overbought, High volume
+2025-08-14 22:15:42,861 - pattern_analyzer - INFO - Multi-indicator validation: weak_confirmation (final confidence: 0.77)
+2025-08-14 22:15:42,920 - telegram_notifier - ERROR - Telegram error sending alert: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-08-14 22:15:42,930 - __main__ - INFO - Analysis completed: True
+2025-08-14 22:15:42,931 - __main__ - INFO - Current time: 22:15:42 IST
+2025-08-14 22:15:42,932 - __main__ - INFO - Next analysis at: 22:30:00 IST
+2025-08-14 22:15:42,933 - __main__ - INFO - Waiting 857 seconds until next 15-minute mark
+2025-08-14 22:15:55,961 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:15:55,965 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:15:55,969 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:15:56,034 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:15:56] "[33mGET /screenshot/screenshots/btc_15min_20250814_221519.png HTTP/1.1[0m" 404 -
+2025-08-14 22:16:25,948 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:16:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:16:25,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:16:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:16:25,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:16:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:16:25,974 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:16:25] "[33mGET /screenshot/screenshots/btc_15min_20250814_221519.png HTTP/1.1[0m" 404 -
+2025-08-14 22:17:26,948 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:17:26] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:17:26,953 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:17:26] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:17:26,962 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:17:26] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:17:26,983 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:17:26] "[33mGET /screenshot/screenshots/btc_15min_20250814_221519.png HTTP/1.1[0m" 404 -
+2025-08-14 22:18:27,940 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:18:27] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:18:27,943 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:18:27] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:18:27,945 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:18:27] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:18:27,973 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:18:27] "[33mGET /screenshot/screenshots/btc_15min_20250814_221519.png HTTP/1.1[0m" 404 -
+2025-08-14 22:19:28,950 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:19:28] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:19:28,953 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:19:28] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:19:28,955 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:19:28] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:19:28,966 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:19:28] "[33mGET /screenshot/screenshots/btc_15min_20250814_221519.png HTTP/1.1[0m" 404 -
+2025-08-14 22:20:29,952 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:20:29] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:20:29,955 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:20:29] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:20:29,960 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:20:29] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:20:29,989 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:20:29] "[33mGET /screenshot/screenshots/btc_15min_20250814_221519.png HTTP/1.1[0m" 404 -
+2025-08-14 22:23:48,983 - __main__ - INFO - Received interrupt signal
+2025-08-14 22:23:49,025 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/75af22c841f43b3cc91326fd53c21073
+2025-08-14 22:23:53,092 - __main__ - INFO - Received interrupt, shutting down...
+2025-08-14 22:23:57,150 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000018E2D3A51D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/75af22c841f43b3cc91326fd53c21073
+2025-08-14 22:24:01,245 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000018E2D360180>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/75af22c841f43b3cc91326fd53c21073
+2025-08-14 22:24:23,474 - screenshot_capture - INFO - Chrome WebDriver initialized successfully
+2025-08-14 22:24:24,823 - indicator_analyzer - INFO - Gemini client initialized for indicator analysis
+2025-08-14 22:24:25,707 - telegram_notifier - INFO - Telegram notifier initialized successfully
+2025-08-14 22:24:26,550 - pattern_analyzer - INFO - Gemini client initialized successfully
+2025-08-14 22:24:26,553 - __main__ - INFO - Starting Bitcoin Trading Pattern Analysis Tool
+2025-08-14 22:24:26,554 - web_app - INFO - Starting web application on port 5000
+2025-08-14 22:24:26,554 - __main__ - INFO - Web interface started on http://localhost:5000
+2025-08-14 22:24:26,571 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.4:5000
+2025-08-14 22:24:26,572 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 22:24:29,387 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8351820589:AAGpJ52gmY-QwjMhadySLi_F_HDr-b3nh7k/sendMessage "HTTP/1.1 200 OK"
+2025-08-14 22:24:29,391 - __main__ - INFO - Waiting for next 15-minute mark before starting analysis...
+2025-08-14 22:24:29,392 - __main__ - INFO - Starting 15-minute analysis loop - will run at :00, :15, :30, :45 marks only
+2025-08-14 22:24:29,392 - __main__ - INFO - Current time: 22:24:29 IST
+2025-08-14 22:24:29,393 - __main__ - INFO - Next analysis at: 22:30:00 IST
+2025-08-14 22:24:29,394 - __main__ - INFO - Waiting 331 seconds until next 15-minute mark
+2025-08-14 22:26:17,597 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:17] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:26:17,600 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:17] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:26:17,603 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:17] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:26:25,472 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:26:25,475 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:26:25,478 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:26:26,453 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:26] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:26:26,456 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:26] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:26:26,461 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:26] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:26:55,943 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:26:55,945 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:26:55,947 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:26:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:27:25,947 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:27:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:27:25,949 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:27:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:27:25,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:27:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:28:26,950 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:28:26] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:28:26,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:28:26] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:28:26,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:28:26] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:29:32,065 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:29:32] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:29:32,069 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:29:32] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:29:32,075 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:29:32] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:29:55,937 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:29:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:29:55,938 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:29:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:29:55,942 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:29:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:30:00,019 - __main__ - INFO - Starting chart analysis cycle
+2025-08-14 22:30:00,024 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-14 22:30:10,789 - screenshot_capture - INFO - Chart loaded successfully
+2025-08-14 22:30:16,354 - screenshot_capture - INFO - Popup dismissal completed
+2025-08-14 22:30:18,611 - screenshot_capture - INFO - Screenshot saved: screenshots\btc_15min_20250814_223018.png
+2025-08-14 22:30:18,611 - __main__ - INFO - Screenshot captured: screenshots\btc_15min_20250814_223018.png
+2025-08-14 22:30:18,613 - pattern_analyzer - INFO - Analyzing chart: screenshots\btc_15min_20250814_223018.png
+2025-08-14 22:30:18,644 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-14 22:30:25,160 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-14 22:30:25,177 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-14 22:30:25,178 - pattern_analyzer - INFO - Pattern analysis completed: none (confidence: 0.00)
+2025-08-14 22:30:25,179 - indicator_analyzer - INFO - Analyzing indicators from: screenshots\btc_15min_20250814_223018.png
+2025-08-14 22:30:25,180 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-14 22:30:25,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:30:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:30:25,963 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:30:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:30:25,967 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:30:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:30:48,776 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-14 22:30:48,781 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-14 22:30:48,782 - indicator_analyzer - INFO - Indicator analysis completed - RSI: 25.0, MACD Signal: bearish_cross
+2025-08-14 22:30:48,810 - telegram_notifier - ERROR - Telegram error sending alert: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-08-14 22:30:48,814 - __main__ - INFO - Analysis completed: False
+2025-08-14 22:30:48,816 - __main__ - INFO - Current time: 22:30:48 IST
+2025-08-14 22:30:48,817 - __main__ - INFO - Next analysis at: 22:45:00 IST
+2025-08-14 22:30:48,818 - __main__ - INFO - Waiting 851 seconds until next 15-minute mark
+2025-08-14 22:31:26,947 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:31:26] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:31:26,948 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:31:26] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:31:26,951 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:31:26] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:31:27,039 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:31:27] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:05,956 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:05] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:05,962 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:05] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:05,972 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:05] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:05,986 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:05] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:14,903 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:14] "[33mGET /screenshot/screenshots%08tc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:22,476 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:22] "[33mGET /screenshot/screenshots%08tc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:25,473 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:25] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:25,476 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:25] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:25,486 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:25] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:25,517 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:25] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:28,137 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:28] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:28,140 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:28] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:28,150 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:28] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:28,195 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:28] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:29,029 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:29,033 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:29,035 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:29,066 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:29,725 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:29,727 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:29,730 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:29,749 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:29,902 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:29,905 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:29,907 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:29,927 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:29] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:30,078 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:30,080 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:30,084 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:30,098 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:30,236 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:30,237 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:30,240 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:30,249 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:30,370 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:30,372 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:30,375 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:30,387 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:30,560 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:30,561 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:30,563 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:30,569 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:30,725 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:30,728 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:30,732 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:30,749 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:30,945 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:30,949 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:30,954 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:30,972 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:30] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:55,473 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:55] "GET /api/stats HTTP/1.1" 200 -
+2025-08-14 22:32:55,476 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:55] "GET /api/results HTTP/1.1" 200 -
+2025-08-14 22:32:55,480 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:55] "GET /api/latest HTTP/1.1" 200 -
+2025-08-14 22:32:55,506 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:55] "[33mGET /screenshot/screenshots/btc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-14 22:32:59,679 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 22:32:59] "[33mGET /screenshot/screenshots%08tc_15min_20250814_223018.png HTTP/1.1[0m" 404 -
+2025-08-15 11:40:24,247 - screenshot_capture - INFO - Chrome WebDriver initialized successfully
+2025-08-15 11:40:25,555 - indicator_analyzer - INFO - Gemini client initialized for indicator analysis
+2025-08-15 11:40:26,654 - telegram_notifier - INFO - Telegram notifier initialized successfully
+2025-08-15 11:40:27,627 - pattern_analyzer - INFO - Gemini client initialized successfully
+2025-08-15 11:40:27,633 - __main__ - INFO - Starting Bitcoin Trading Pattern Analysis Tool
+2025-08-15 11:40:27,634 - web_app - INFO - Starting web application on port 5000
+2025-08-15 11:40:27,635 - __main__ - INFO - Web interface started on http://localhost:5000
+2025-08-15 11:40:27,705 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2025-08-15 11:40:27,705 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 11:40:31,031 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8351820589:AAGpJ52gmY-QwjMhadySLi_F_HDr-b3nh7k/sendMessage "HTTP/1.1 200 OK"
+2025-08-15 11:40:31,033 - __main__ - INFO - Waiting for next 15-minute mark before starting analysis...
+2025-08-15 11:40:31,033 - __main__ - INFO - Starting 15-minute analysis loop - will run at :00, :15, :30, :45 marks only
+2025-08-15 11:40:31,034 - __main__ - INFO - Current time: 11:40:31 IST
+2025-08-15 11:40:31,034 - __main__ - INFO - Next analysis at: 11:45:00 IST
+2025-08-15 11:40:31,034 - __main__ - INFO - Waiting 269 seconds until next 15-minute mark
+2025-08-15 11:45:00,011 - __main__ - INFO - Starting chart analysis cycle
+2025-08-15 11:45:00,016 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-15 11:45:11,172 - screenshot_capture - INFO - Chart loaded successfully
+2025-08-15 11:45:16,476 - screenshot_capture - INFO - Popup dismissal completed
+2025-08-15 11:45:18,609 - screenshot_capture - INFO - Screenshot saved: screenshots\btc_15min_20250815_114518.png
+2025-08-15 11:45:18,609 - __main__ - INFO - Screenshot captured: screenshots\btc_15min_20250815_114518.png
+2025-08-15 11:45:18,609 - pattern_analyzer - INFO - Analyzing chart: screenshots\btc_15min_20250815_114518.png
+2025-08-15 11:45:18,627 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 11:45:34,072 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 11:45:34,091 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 11:45:34,093 - pattern_analyzer - INFO - Pattern analysis completed: none (confidence: 0.00)
+2025-08-15 11:45:34,094 - indicator_analyzer - INFO - Analyzing indicators from: screenshots\btc_15min_20250815_114518.png
+2025-08-15 11:45:34,096 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 11:45:55,265 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 11:45:55,268 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 11:45:55,269 - indicator_analyzer - INFO - Indicator analysis completed - RSI: 48.0, MACD Signal: bullish_cross
+2025-08-15 11:45:55,285 - telegram_notifier - ERROR - Telegram error sending alert: Unknown error in HTTP implementation: RuntimeError('Event loop is closed')
+2025-08-15 11:45:55,287 - __main__ - INFO - Analysis completed: False
+2025-08-15 11:45:55,288 - __main__ - INFO - Current time: 11:45:55 IST
+2025-08-15 11:45:55,289 - __main__ - INFO - Next analysis at: 12:00:00 IST
+2025-08-15 11:45:55,289 - __main__ - INFO - Waiting 845 seconds until next 15-minute mark
+2025-08-15 11:47:41,080 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "GET / HTTP/1.1" 200 -
+2025-08-15 11:47:41,368 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-15 11:47:41,405 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-15 11:47:41,427 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:47:41,428 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:47:41,431 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:47:41,463 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:47:41,465 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-15 11:47:44,597 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:44] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:47:44,598 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:44] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:47:44,601 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:44] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:47:44,612 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:44] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:47:47,714 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:47:47] "[33mGET /screenshot/screenshots%08tc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:48:11,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:48:11,823 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:48:11,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:48:11,835 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:48:41,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:48:41,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:48:41,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:48:41,843 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:48:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:49:11,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:49:11,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:49:11,823 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:49:11,831 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:49:41,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:49:41,825 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:49:41,829 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:49:41,851 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:49:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:50:11,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:50:11,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:50:11,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:50:11,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:50:41,808 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:50:41,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:50:41,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:50:41,830 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:50:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:51:11,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:51:11,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:51:11,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:51:11,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:51:49,811 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:51:49,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:51:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:51:49,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:51:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:52:49,811 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:52:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:52:49,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:52:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:52:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:52:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:52:49,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:52:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:53:21,708 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:21] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:53:21,711 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:21] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:53:21,718 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:21] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:53:21,731 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:21] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:53:41,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:53:41,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:53:41,825 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:53:41,840 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:53:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:54:11,811 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:54:11,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:54:11,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:54:11,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:54:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:54:49,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:54:49,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:54:49,845 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:54:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:55:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:55:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:55:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:55:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:55:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:55:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:55:49,825 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:55:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:56:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:56:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:56:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:56:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:56:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:56:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:56:49,834 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:56:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:57:49,811 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:57:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:57:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:57:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:57:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:57:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:57:49,838 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:57:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:58:49,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:58:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:58:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:58:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:58:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:58:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:58:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:58:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 11:59:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:59:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 11:59:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:59:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 11:59:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:59:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 11:59:49,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 11:59:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:00:00,035 - __main__ - INFO - Starting chart analysis cycle
+2025-08-15 12:00:00,035 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-15 12:00:07,681 - screenshot_capture - INFO - Chart loaded successfully
+2025-08-15 12:00:12,918 - screenshot_capture - INFO - Popup dismissal completed
+2025-08-15 12:00:15,057 - screenshot_capture - INFO - Screenshot saved: screenshots\btc_15min_20250815_120014.png
+2025-08-15 12:00:15,057 - __main__ - INFO - Screenshot captured: screenshots\btc_15min_20250815_120014.png
+2025-08-15 12:00:15,057 - pattern_analyzer - INFO - Analyzing chart: screenshots\btc_15min_20250815_120014.png
+2025-08-15 12:00:15,068 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 12:00:22,751 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 12:00:22,753 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 12:00:22,753 - pattern_analyzer - INFO - Pattern analysis completed: none (confidence: 0.00)
+2025-08-15 12:00:22,753 - indicator_analyzer - INFO - Analyzing indicators from: screenshots\btc_15min_20250815_120014.png
+2025-08-15 12:00:22,754 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 12:00:40,813 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 12:00:40,816 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 12:00:40,816 - indicator_analyzer - INFO - Indicator analysis completed - RSI: 58.0, MACD Signal: neutral
+2025-08-15 12:00:41,824 - telegram_notifier - ERROR - Telegram error sending alert: Pool timeout: All connections in the connection pool are occupied. Request was *not* sent to Telegram. Consider adjusting the connection pool size or the pool timeout.
+2025-08-15 12:00:41,825 - __main__ - INFO - Analysis completed: False
+2025-08-15 12:00:41,825 - __main__ - INFO - Current time: 12:00:41 IST
+2025-08-15 12:00:41,825 - __main__ - INFO - Next analysis at: 12:15:00 IST
+2025-08-15 12:00:41,826 - __main__ - INFO - Waiting 858 seconds until next 15-minute mark
+2025-08-15 12:00:49,803 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:00:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:00:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:00:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:00:49,808 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:00:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:00:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:00:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:00:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:00:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:01:49,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:01:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:01:49,810 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:01:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:01:49,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:01:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:01:49,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:01:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:01:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:01:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:02:49,810 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:02:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:02:49,811 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:02:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:02:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:02:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:02:49,837 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:02:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:02:49,846 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:02:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:03:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:03:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:03:49,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:03:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:03:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:03:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:03:49,834 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:03:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:03:49,836 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:03:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:04:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:04:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:04:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:04:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:04:49,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:04:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:04:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:04:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:04:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:04:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:05:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:05:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:05:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:05:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:05:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:05:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:05:49,829 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:05:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:05:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:05:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:06:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:06:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:06:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:06:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:06:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:06:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:06:49,831 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:06:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:06:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:06:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:07:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:07:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:07:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:07:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:07:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:07:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:07:49,835 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:07:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:07:49,837 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:07:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:08:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:08:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:08:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:08:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:08:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:08:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:08:49,842 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:08:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:08:49,844 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:08:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:09:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:09:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:09:49,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:09:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:09:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:09:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:09:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:09:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:09:49,835 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:09:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:10:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:10:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:10:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:10:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:10:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:10:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:10:49,831 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:10:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:10:49,834 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:10:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:11:49,804 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:11:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:11:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:11:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:11:49,807 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:11:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:11:49,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:11:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:11:49,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:11:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:12:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:12:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:12:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:12:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:12:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:12:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:12:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:12:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:12:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:12:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:13:49,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:13:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:13:49,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:13:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:13:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:13:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:13:49,825 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:13:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:13:49,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:13:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:14:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:14:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:14:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:14:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:14:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:14:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:14:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:14:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:14:49,835 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:14:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:15:00,059 - __main__ - INFO - Starting chart analysis cycle
+2025-08-15 12:15:00,060 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-15 12:15:09,852 - screenshot_capture - INFO - Chart loaded successfully
+2025-08-15 12:15:15,122 - screenshot_capture - INFO - Popup dismissal completed
+2025-08-15 12:15:17,299 - screenshot_capture - INFO - Screenshot saved: screenshots\btc_15min_20250815_121517.png
+2025-08-15 12:15:17,300 - __main__ - INFO - Screenshot captured: screenshots\btc_15min_20250815_121517.png
+2025-08-15 12:15:17,300 - pattern_analyzer - INFO - Analyzing chart: screenshots\btc_15min_20250815_121517.png
+2025-08-15 12:15:17,318 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 12:15:23,880 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 12:15:23,887 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 12:15:23,888 - pattern_analyzer - INFO - Pattern analysis completed: none (confidence: 0.00)
+2025-08-15 12:15:23,888 - indicator_analyzer - INFO - Analyzing indicators from: screenshots\btc_15min_20250815_121517.png
+2025-08-15 12:15:23,889 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 12:15:43,845 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 12:15:43,849 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 12:15:43,852 - indicator_analyzer - INFO - Indicator analysis completed - RSI: 55.0, MACD Signal: bullish_cross
+2025-08-15 12:15:44,871 - telegram_notifier - ERROR - Telegram error sending alert: Pool timeout: All connections in the connection pool are occupied. Request was *not* sent to Telegram. Consider adjusting the connection pool size or the pool timeout.
+2025-08-15 12:15:44,871 - __main__ - INFO - Analysis completed: False
+2025-08-15 12:15:44,872 - __main__ - INFO - Current time: 12:15:44 IST
+2025-08-15 12:15:44,872 - __main__ - INFO - Next analysis at: 12:30:00 IST
+2025-08-15 12:15:44,872 - __main__ - INFO - Waiting 855 seconds until next 15-minute mark
+2025-08-15 12:15:49,804 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:15:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:15:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:15:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:15:49,807 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:15:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:15:49,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:15:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:15:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:15:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:15:49,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:15:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:16:40,984 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:16:40] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:16:41,004 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:16:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:16:41,030 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:16:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:16:41,124 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:16:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:16:41,144 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:16:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:16:41,165 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:16:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:17:11,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:17:11,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:17:11,823 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:17:11,838 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:17:11,843 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:17:11,848 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:17:41,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:17:41,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:17:41,829 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:17:41,866 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:17:41,870 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:17:41,882 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:17:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:18:42,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:18:42] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:18:42,823 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:18:42] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:18:42,831 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:18:42] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:18:42,852 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:18:42] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:18:42,859 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:18:42] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:18:42,872 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:18:42] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:19:11,432 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:19:11,434 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:19:11,436 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:19:11,446 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:19:11,449 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:19:11,454 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:19:41,434 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:19:41,435 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:19:41,437 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:19:41,451 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:19:41,458 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:19:41,461 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:19:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:20:11,445 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:20:11,447 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:20:11,449 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:20:11,458 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:20:11,460 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:20:11,463 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:20:41,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:20:41,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:20:41,830 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:20:41,845 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:20:41,847 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:20:41,851 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:20:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:21:42,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:21:42] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:21:42,824 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:21:42] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:21:42,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:21:42] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:21:42,845 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:21:42] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:21:42,850 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:21:42] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:21:42,853 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:21:42] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:22:43,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:22:43] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:22:43,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:22:43] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:22:43,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:22:43] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:22:43,865 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:22:43] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:22:43,871 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:22:43] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:22:43,875 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:22:43] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:23:44,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:23:44] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:23:44,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:23:44] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:23:44,811 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:23:44] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:23:44,834 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:23:44] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:23:44,842 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:23:44] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:23:44,852 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:23:44] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:24:45,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:24:45] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:24:45,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:24:45] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:24:45,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:24:45] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:24:45,838 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:24:45] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:24:45,842 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:24:45] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:24:45,848 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:24:45] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:25:46,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:25:46] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:25:46,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:25:46] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:25:46,824 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:25:46] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:25:46,850 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:25:46] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:25:46,854 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:25:46] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:25:46,861 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:25:46] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:26:47,807 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:26:47] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:26:47,808 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:26:47] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:26:47,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:26:47] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:26:47,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:26:47] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:26:47,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:26:47] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:26:47,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:26:47] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:27:48,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:27:48] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:27:48,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:27:48] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:27:48,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:27:48] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:27:48,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:27:48] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:27:48,835 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:27:48] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:27:48,841 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:27:48] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:28:49,808 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:28:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:28:49,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:28:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:28:49,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:28:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:28:49,825 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:28:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:28:49,830 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:28:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:28:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:28:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:29:29,717 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:29] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:29:29,727 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:29] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:29:29,732 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:29] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:29:29,748 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:29] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:29:29,751 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:29] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:29:29,756 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:29] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:29:41,805 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:29:41,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:29:41,807 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:29:41,824 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:29:41,824 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:29:41,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:29:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:00,035 - __main__ - INFO - Starting chart analysis cycle
+2025-08-15 12:30:00,035 - screenshot_capture - INFO - Loading TradingView Bitcoin chart...
+2025-08-15 12:30:08,704 - screenshot_capture - INFO - Chart loaded successfully
+2025-08-15 12:30:11,804 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:30:11,804 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:30:11,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:30:11,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:11,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:11,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:13,981 - screenshot_capture - INFO - Popup dismissal completed
+2025-08-15 12:30:16,162 - screenshot_capture - INFO - Screenshot saved: screenshots\btc_15min_20250815_123015.png
+2025-08-15 12:30:16,162 - __main__ - INFO - Screenshot captured: screenshots\btc_15min_20250815_123015.png
+2025-08-15 12:30:16,164 - pattern_analyzer - INFO - Analyzing chart: screenshots\btc_15min_20250815_123015.png
+2025-08-15 12:30:16,173 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 12:30:35,587 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 12:30:35,593 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 12:30:35,593 - pattern_analyzer - INFO - Pattern analysis completed: bullish_engulfing (confidence: 0.90)
+2025-08-15 12:30:35,593 - indicator_analyzer - INFO - Analyzing indicators from: screenshots\btc_15min_20250815_123015.png
+2025-08-15 12:30:35,594 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-08-15 12:30:49,712 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-08-15 12:30:49,716 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-08-15 12:30:49,716 - indicator_analyzer - INFO - Indicator analysis completed - RSI: 55.0, MACD Signal: neutral
+2025-08-15 12:30:49,718 - indicator_analyzer - INFO - Pattern validation: no_confirmation (score: 0.00)
+2025-08-15 12:30:49,718 - indicator_analyzer - INFO - Confirmation reasons: 
+2025-08-15 12:30:49,719 - pattern_analyzer - INFO - Multi-indicator validation: no_confirmation (final confidence: 0.63)
+2025-08-15 12:30:49,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:30:49,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:30:49,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:30:49,837 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:49,839 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:49,843 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:30:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:30:50,734 - telegram_notifier - ERROR - Telegram error sending alert: Pool timeout: All connections in the connection pool are occupied. Request was *not* sent to Telegram. Consider adjusting the connection pool size or the pool timeout.
+2025-08-15 12:30:50,737 - __main__ - INFO - Analysis completed: True
+2025-08-15 12:30:50,738 - __main__ - INFO - Current time: 12:30:50 IST
+2025-08-15 12:30:50,738 - __main__ - INFO - Next analysis at: 12:45:00 IST
+2025-08-15 12:30:50,738 - __main__ - INFO - Waiting 849 seconds until next 15-minute mark
+2025-08-15 12:31:05,449 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:31:05,450 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:31:05,453 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:31:05,462 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:05,463 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:05,468 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:05,473 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:05] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:11,440 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:31:11,441 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:31:11,442 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:31:11,450 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:11,451 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:11,453 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:11,455 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:41,429 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:31:41,430 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:31:41,431 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:31:41,441 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:41,442 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:41,444 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:31:41,448 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:31:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:11,431 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:32:11,435 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:32:11,437 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:32:11,454 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:11,456 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:11,461 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:11,470 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:41,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:32:41,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:32:41,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:32:41,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:41,829 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:41,830 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:32:41,835 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:32:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:11,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:33:11,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:33:11,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:33:11,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:11,823 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:11,825 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:11,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:33:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:33:49,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:33:49,837 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:49,840 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:49,844 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:33:49,846 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:33:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:34:49,820 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:34:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:34:49,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:34:49,836 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:34:49,838 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:34:49,842 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:34:49,845 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:34:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:35:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:35:49,808 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:35:49,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:35:49,827 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:35:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:35:49,838 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:35:49,856 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:35:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:36:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:36:49,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:36:49,812 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:36:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:36:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:36:49,842 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:36:49,848 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:36:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:37:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:37:49,807 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:37:49,809 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:37:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:37:49,823 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:37:49,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:37:49,830 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:37:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:38:49,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:38:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:38:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:38:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:38:49,833 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:38:49,836 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:38:49,844 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:38:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:39:49,813 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:39:49,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:39:49,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:39:49,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:39:49,829 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:39:49,832 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:39:49,840 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:39:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:40:49,816 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:40:49,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:40:49,818 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:40:49,837 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:40:49,839 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:40:49,843 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:40:49,848 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:40:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:11,430 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:41:11,431 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:41:11,433 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:41:11,445 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:11,448 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:11,452 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:11,463 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:41,432 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:41:41,433 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:41:41,435 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:41:41,445 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:41,445 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:41,447 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:41:41,450 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:41:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:11,440 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:42:11,441 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:42:11,442 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:42:11,455 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:11,455 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:11,457 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:11,460 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:41,802 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:42:41,803 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:42:41,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:42:41,819 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:41,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:41,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:42:41,830 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:42:41] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:11,814 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:43:11,815 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:43:11,817 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:43:11,824 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:11,826 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:11,829 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:11,834 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:11] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:49,804 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "GET /api/stats HTTP/1.1" 200 -
+2025-08-15 12:43:49,806 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "GET /api/results HTTP/1.1" 200 -
+2025-08-15 12:43:49,807 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "GET /api/latest HTTP/1.1" 200 -
+2025-08-15 12:43:49,821 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_123015.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:49,822 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_121517.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:49,824 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_120014.png HTTP/1.1[0m" 404 -
+2025-08-15 12:43:49,828 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 12:43:49] "[33mGET /screenshot/screenshots/btc_15min_20250815_114518.png HTTP/1.1[0m" 404 -
